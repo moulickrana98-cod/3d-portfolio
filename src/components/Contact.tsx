@@ -25,7 +25,7 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/moulickrana"
+              href="https://github.com/moulickrana98-cod"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"

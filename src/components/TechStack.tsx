@@ -16,9 +16,10 @@ const imageUrls = [
   "/images/react2.webp",
   "/images/next2.webp",
   "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
+  "/images/laravel.png",
+  "/images/php.png",
   "/images/mysql.webp",
+  "/images/postgresql.png",
   "/images/typescript.webp",
   "/images/javascript.webp",
 ];

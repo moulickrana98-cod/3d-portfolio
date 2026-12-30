@@ -15,16 +15,16 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Laravel Developer</h4>
+                <h4>Software Developer</h4>
                 <h5>Silver Touch Technologies</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Contributing to enterprise-grade web application development using
-              Laravel and PHP. Designing and optimizing MySQL database schemas,
-              building RESTful APIs, and collaborating with cross-functional teams
-              to deliver high-quality software on schedule.
+              Building e-governance platforms for government clients, including the
+              National Medical Commission portal and GUDM citizen services. Work
+              covers REST APIs, role-based access, PDF receipts and certificates,
+              and search modules across Laravel, CakePHP, .NET and Next.js.
             </p>
           </div>
           <div className="career-info-box">

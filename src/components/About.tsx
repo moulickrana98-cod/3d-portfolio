@@ -6,12 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am a Laravel Developer based in Ahmedabad with hands-on experience
-          building scalable web applications, payment-integrated platforms, and
-          real-time systems from the ground up. My journey spans WebCodeGenie
-          Technology, Yudiz Solution Ltd., and now Silver Touch Technologies —
-          building everything from API backends to taking on Project Lead
-          responsibilities, managing timelines and team coordination.
+          I am a Full Stack Software Developer based in Ahmedabad with 3+ years of
+          experience building web applications, REST APIs and payment-integrated
+          platforms. My journey spans WebCodeGenie Technology, Yudiz Solution
+          Ltd., and now Silver Touch Technologies, where I work on e-governance
+          platforms for government clients using Laravel, .NET and Next.js.
         </p>
       </div>
     </div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Geist, Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a33"/><stop offset="1" stop-color="#0b080c"/></linearGradient></defs>
+  <rect width="960" height="540" rx="16" fill="url(#g)"/>
+  <circle cx="830" cy="90" r="190" fill="none" stroke="#5eead4" stroke-opacity=".18" stroke-width="2"/>
+  <circle cx="830" cy="90" r="120" fill="none" stroke="#5eead4" stroke-opacity=".3" stroke-width="2"/>
+  <rect x="70" y="222" width="64" height="5" fill="#5eead4"/>
+  <text x="70" y="300" font-size="62" font-weight="600" fill="#eae5ec">E-Commerce Package</text>
+  <text x="70" y="352" font-size="29" fill="#adacac">Reusable Laravel Package</text>
+</svg>

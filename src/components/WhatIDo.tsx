@@ -91,8 +91,8 @@ const WhatIDo = () => {
               <h4>Robust Server-Side Development</h4>
               <p>
                 Laravel specialist building scalable backends, RESTful APIs, and
-                real-time systems — from wallet apps to law management platforms
-                shipped for real-world clients.
+                real-time systems — from wallet apps to e-governance platforms for
+                government clients.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -101,7 +101,8 @@ const WhatIDo = () => {
                 <div className="what-tags">REST APIs</div>
                 <div className="what-tags">WebSockets</div>
                 <div className="what-tags">MySQL</div>
-                <div className="what-tags">Firebase FCM</div>
+                <div className="what-tags">PostgreSQL</div>
+                <div className="what-tags">Node.js</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -138,8 +139,8 @@ const WhatIDo = () => {
                 <div className="what-tags">Plaid</div>
                 <div className="what-tags">Maps API</div>
                 <div className="what-tags">React JS</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">Server Management</div>
+                <div className="what-tags">Next.js</div>
+                <div className="what-tags">Firebase FCM</div>
               </div>
               <div className="what-arrow"></div>
             </div>

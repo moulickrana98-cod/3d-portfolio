@@ -59,7 +59,7 @@ const SocialIcons = () => {
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
           <a
-            href="https://github.com/moulickrana"
+            href="https://github.com/moulickrana98-cod"
             target="_blank"
             rel="noreferrer"
           >
